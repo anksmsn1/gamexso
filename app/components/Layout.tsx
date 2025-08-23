@@ -54,16 +54,16 @@ const Layout: React.FC = () => {
             <h1 className="text-3xl md:text-4xl font-bold">
               <span className="text-red-600">Every Second</span>
               <br className="hidden md:block" />
-              Registered new users
+              Registered new users!
             </h1>
-            <h2 className="text-3xl md:text-4xl font-bold mt-2">
+            {/* <h2 className="text-3xl md:text-4xl font-bold mt-2">
               <span className="text-red-600">12 Lacks +</span>
               <br className="hidden md:block" />
               Highest Winnings Everyday
-            </h2>
+            </h2> */}
           </div>
           <div className="bg-yellow-500 text-black font-bold py-3 px-6 md:py-4 md:px-8 rounded-lg text-base md:text-lg">
-            Winning + GST Refund Everyday
+           Let&apos;s Enjoy Free Games!
           </div>
           <div className="flex space-x-4 mt-4 md:mt-6">
             <a href="#" onClick={handleIosClick} className="flex items-center space-x-2">

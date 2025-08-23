@@ -16,8 +16,8 @@ export async function  POST(req: NextRequest) {
       port: 587, // or 465 for secure
       secure: false, // true for 465, false for other ports
       auth: {
-        user: "hostludo@gmail.com",
-        pass: "aacmmsuxclrhdjok",
+        user: "gamexsoofficial@gmail.com",
+        pass: "mszhuypdknyiynes",
       },
     });
 

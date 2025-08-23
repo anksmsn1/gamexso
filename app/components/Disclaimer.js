@@ -5,7 +5,7 @@ const Disclaimer = () => {
         <div className="border border-gray-600 bg-black p-6 rounded-lg text-white max-w-3xl w-full">
           <h2 className="text-xl font-bold mb-4 text-center">Disclaimer</h2>
           <p>
-          "At Gamexso, we prioritize responsible gaming and will never require players to deposit real money to enjoy our games. We offer free deposits and bonuses to give you a risk-free way to explore and try out our games. If you choose to deposit funds, please remember that it’s entirely voluntary, and any deposits are made at your discretion. We are not liable for any losses incurred as a result of deposits. Play responsibly and enjoy the experience!"
+          "Gamexso is a platform offering only free-to-play skill-based games intended purely for entertainment. We do not offer real-money gaming, betting, or wagering of any kind, and no cash prizes or income opportunities are provided. Access is strictly limited to users 18 years of age or older. Please note that games may be addictive and involve an element of risk; we encourage responsible play at your own discretion, in full compliance with Indian laws and the guidelines of the Advertising Standards Council of India."
 
 
           </p>

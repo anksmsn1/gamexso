@@ -8,6 +8,7 @@ import Disclaimer from './components/Disclaimer';
 import Testimonials from './components/Testimonials';
 import DownloadGameBanner from './components/DownloadGameBanner';
 import Footer from './components/Footer'; 
+import ServicesPage from './components/Services';
 export default function Home() {
   return (
     <>
@@ -17,14 +18,15 @@ export default function Home() {
       <Layout />
       <StylishHr variant="iconDivider" />
 
-      <Features/>
+      {/* <Features/> */}
+      <ServicesPage/>
       <StylishHr variant="iconDivider" />
 
       <Games/>
 
       <StylishHr variant="iconDivider" />
-      <OurPartners/>
-      <StylishHr variant="iconDivider" />
+      {/* <OurPartners/> */}
+      {/* <StylishHr variant="iconDivider" /> */}
       <Disclaimer />
       <StylishHr variant="iconDivider" />
       <Testimonials />
