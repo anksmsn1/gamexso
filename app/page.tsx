@@ -12,27 +12,28 @@ import ServicesPage from './components/Services';
 export default function Home() {
   return (
     <>
-    <Navbar/>
+    <h1 className='text-center text-lg mt-10'>We are Under Construction Right Now!</h1>
+    {/* <Navbar/>
     <main className="bg-black text-white">
       
       <Layout />
       <StylishHr variant="iconDivider" />
 
-      {/* <Features/> */}
+      <Features/>
       <ServicesPage/>
       <StylishHr variant="iconDivider" />
 
       <Games/>
 
       <StylishHr variant="iconDivider" />
-      {/* <OurPartners/> */}
-      {/* <StylishHr variant="iconDivider" /> */}
+      <OurPartners/>
+      <StylishHr variant="iconDivider" />
       <Disclaimer />
       <StylishHr variant="iconDivider" />
       <Testimonials />
       <DownloadGameBanner/>
       <Footer/>
-    </main>
+    </main> */}
     </>
   );
 }
